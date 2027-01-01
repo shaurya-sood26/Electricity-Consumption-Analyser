@@ -30,6 +30,17 @@ It provides insights into state-wise electricity consumption and helps estimate 
 - Retrieves previously stored records.
 - Provides a history viewer with refresh and clear functionality.
 
+## Application Screenshots
+
+### 1. State Analysis Dashboard
+![Dashboard](assets/screenshots/dashboard.png)
+
+### 2. Household Electricity Analyzer
+![Household Analyzer](assets/screenshots/household-analyzer.png)
+
+### 3. MongoDB History
+![MongoDB History](assets/screenshots/mongodb-history.png)
+
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
