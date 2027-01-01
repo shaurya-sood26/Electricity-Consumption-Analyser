@@ -33,13 +33,13 @@ It provides insights into state-wise electricity consumption and helps estimate 
 ## Application Screenshots
 
 ### 1. State Analysis Dashboard
-![Dashboard](assets/screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
 ### 2. Household Electricity Analyzer
-![Household Analyzer](assets/screenshots/household-analyzer.png)
+![Household Analyzer](household_analyser.png)
 
 ### 3. MongoDB History
-![MongoDB History](assets/screenshots/mongodb-history.png)
+![MongoDB History](mongodb_history.png)
 
 ## 🛠️ Tech Stack
 
